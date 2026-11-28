@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "個人情報を持たない選択とデータリスク",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "エヌビディア先端半導体が中国データセンターで確認",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "政府がデータセンター整備に向けた指針策定へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "関文科相の問責決議案が否決、消費税法案の審議へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "生成AIへの不安「犯罪悪用」が73パーセント、NHK世論調査",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "deep",
+        "title": "個人情報を持たない選択：ゆで太郎の事例から考えるリスク管理",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "skill",
+        "title": "「相関関係」と「因果関係」の違いを見極める",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "自社EC撤退に見るセキュリティの現実",
     "segments": [
