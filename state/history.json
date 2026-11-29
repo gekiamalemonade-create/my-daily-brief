@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "SaaS終焉論の真相とAI時代の未来",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "ソニーネットワークがGPUクラウド参入",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "全国の秋サケ漁獲量がほぼ半減",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "headline",
+        "title": "自民党が第3子以降1000万円給付を提言",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "JR新宿と秋葉原の発車メロディにヨドバシソング",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "deep",
+        "title": "SaaS終焉論の真相とAIエージェント時代の未来",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "誰にどんな立ち位置で届けるかを定めるSTP分析の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "title": "個人情報を持たない選択とデータリスク",
     "segments": [
