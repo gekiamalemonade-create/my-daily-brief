@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "ケンズデイリーブリーフ 12月1日",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "ハウス食品、壱番屋を売却へ",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "headline",
+        "title": "びっくりドンキーがハンバーグロボット公開",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "西山製麺が全米デジタルマップへ",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "政府、防衛費を積み増す方向で調整",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "西山製麺の事例から学ぶグローバルニッチのIT戦略",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "4Pの総仕上げ：マーケティングミックス全体の一貫性と連動性",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "title": "SaaS終焉論の真相とAI時代の未来",
     "segments": [
