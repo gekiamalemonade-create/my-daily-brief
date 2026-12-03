@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "AIエージェントの常時稼働と業務変革",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "メルカリ、アカウントやパスキー復旧にスマホのマイナカード利用する新方式",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+        "interest": "起業"
+      },
+      {
+        "kind": "deep",
+        "title": "AIエージェントの常時稼働がもたらす業務プロセスの変革とデータ活用の実務",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "価格交渉を優位に進めるための事前準備：顧客のベネフィット言語化とアンカリングの基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "title": "世界に学ぶ農業モデルと限界利益の思考法",
     "segments": [
