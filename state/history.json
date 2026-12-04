@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "健康表示の監視強化と取引先データ管理の教訓",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "米11月雇用統計で就業者数が減少に転じ市場予想下回る",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "ZOZO、開発環境から取引先口座情報など追加漏えい",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "エヌビディアCEO、米上院公聴会でAIチップ密輸を証言",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "食料品の消費税減税法案、7日に参院特委で質疑へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "ネット広告と健康表示の監視強化：実務で知るべき法規制と根拠設計",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "skill",
+        "title": "サンプルサイズと偏り：少数の顧客の声に惑わされないデータ分析",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "title": "AIエージェントの常時稼働と業務変革",
     "segments": [
