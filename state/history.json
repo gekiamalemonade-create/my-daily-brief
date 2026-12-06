@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "もち米高止まりとAIエージェントの安全管理",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "YouTubeが完全AI生成楽曲への収益分配を停止へ",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "AIコーディングツールの設定から認証情報漏洩が多発",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "国会会期末が接近、食料品消費税法案の協議大詰め",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "太平洋クロマグロ大型魚、日本の漁獲枠25％増枠が決定",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "deep",
+        "title": "深掘り：米価高騰が波及するもち米市場の異変と流通構造",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "ユニットエコノミクス（LTV/CAC比率）の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "title": "健康表示の監視強化と取引先データ管理の教訓",
     "segments": [
