@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "生成AI効率化の罠と運転資金の鉄則",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "消費税減税法案をめぐる与野党の調整難航",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "スペースXとテスラの経営統合協議が打ち切り",
+        "interest": "起業"
+      },
+      {
+        "kind": "headline",
+        "title": "LINEがグループで使えるAIお願い機能を提供開始",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "内閣府がコンテンツ地方創生拠点の公募を開始",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "deep",
+        "title": "時短できても利益が増えない生成AIの生産性パラドックス",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "黒字倒産を防ぐ運転資金の考え方と入出金のタイムラグ",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "title": "もち米高止まりとAIエージェントの安全管理",
     "segments": [
