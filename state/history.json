@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "生成AIの生産性パラドックスと自律化",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "Canvaが制作から公開まで担う新AIを発表",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "ワンバンクがAI専用プリペイドカードを提供",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "食料品の消費税減税法案を巡る国会の動き",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "JR東日本がご当地Suicaを順次開始へ",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "deep",
+        "title": "時短できても利益が増えない生成AIの生産性パラドックス",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "カスタマージャーニーマップを活用した顧客理解の解像度向上",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "生成AI効率化の罠と運転資金の鉄則",
     "segments": [
