@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Ken's Daily Brief 2026年12月10日",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "全国のAIエージェント活用事例マップ公開",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "米FRBが政策金利を0.25パーセント引き上げ",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "食料品の消費税減税法案を巡る質疑へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "日EU間で鳥インフルエンザの地域主義で合意",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "deep",
+        "title": "AIを使って売上を伸ばした企業の例：業務効率化を超えた実践的アプローチ",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "ビジネスの安全装置「損益分岐点」の考え方と計算の仕組み",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "生成AIの生産性パラドックスと自律化",
     "segments": [
