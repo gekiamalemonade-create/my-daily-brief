@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Ken's Daily Brief 20261212",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "食料品消費税減税法案が参院特別委で否決",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "GoogleがGeminiエージェントの提供開始",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "音声AIスタートアップKotobaの買収とGENIACの成果",
+        "interest": "起業"
+      },
+      {
+        "kind": "headline",
+        "title": "イスラエル新首相にアイゼンコット氏が就任",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "deep",
+        "title": "京都市バスで合憲判断の二重価格：オーバーツーリズム対策と価格戦略の実際",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "skill",
+        "title": "顧客の「高い」を乗り越えるリフレーミングと条件分解の技術",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "Ken's Daily Brief 2026-12-11",
     "segments": [
