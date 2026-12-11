@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Ken's Daily Brief 2026-12-11",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "日立とSakana AIがフィジカルAIのセキュリティーで提携",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "松井証券への国内株移管が大幅増の見込み",
+        "interest": "投資・資産形成"
+      },
+      {
+        "kind": "headline",
+        "title": "外国為替市場でことし7月以来の円安水準",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "農林水産省がアス→ノウ プラットフォームの会員募集を開始",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "deep",
+        "title": "農業分野におけるプラットフォーム連携とデータ活用の実際",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "購入の階段を設計するファネル分析の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Ken's Daily Brief 2026年12月10日",
     "segments": [
