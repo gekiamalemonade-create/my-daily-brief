@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "GPT-6.3登場と自律型AI",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "WTI原油先物が75ドル台に下落",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "サントリーが代替システムで出荷再開",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "東京湾アクアラインの時間帯別料金が見直しへ",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "headline",
+        "title": "ウクライナとロシアが一時停戦を支持",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "deep",
+        "title": "OpenAI「GPT-6.3 Astra」登場：自律稼働とコスト激変",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "施策の効果を見極める「A/Bテスト」と統計的有意性の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "title": "Ken's Daily Brief 20261212",
     "segments": [
