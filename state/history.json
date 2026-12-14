@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "食品ロスを価値に変えるフードシェアリング設計",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "日銀が12月の全国企業短期経済観測調査を発表",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "松屋銀座でステーブルコイン決済の実証実験が開始",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "マイクロソフトのアジュールで大規模障害が発生し復旧",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "イスラエル新外相がガザの現状を人道的悲劇と表明",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "deep",
+        "title": "食品ロス削減と収益化の両立：ローソン×Too Good To Goが挑むフードシェアリングの設計",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "売上高の罠から抜け出す「粗利」の基本とプロダクトミックス",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "GPT-6.3登場と自律型AI",
     "segments": [
