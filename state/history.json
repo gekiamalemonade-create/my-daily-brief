@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "AI自律経営の現在地と交渉技術",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "ChatGPTのエージェントdotがメール対応を拡大",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "11月の訪日外国人旅行者は362万人余で過去最高",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "宝ホールディングスで米ファンド提案の社外取解任が可決",
+        "interest": "投資・資産形成"
+      },
+      {
+        "kind": "headline",
+        "title": "イタリア産生ハムが2027年にも輸入再開へ",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "deep",
+        "title": "AIエージェントだけで会社経営は成立するか：自律型企業実験に見る起業の現在地",
+        "interest": "起業"
+      },
+      {
+        "kind": "skill",
+        "title": "値引き要求にそのまま応じない「条件交換」の交渉技術",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "食品ロスを価値に変えるフードシェアリング設計",
     "segments": [
