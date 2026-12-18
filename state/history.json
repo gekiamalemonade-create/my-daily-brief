@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "日銀利上げ観測とClaude音声入力",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "ClaudeがPC全アプリでの音声入力に対応",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "PayPayが海外決済15サービスと連携強化",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "地方税収格差の是正へ税制改正大綱が決定",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "headline",
+        "title": "NYダウが1057ドル急騰",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "deep",
+        "title": "政策金利1.5％時代へ：日銀利上げ観測の背景と影響",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "skill",
+        "title": "標準偏差で捉えるビジネスのリスク",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "AI自律経営の現在地と交渉技術",
     "segments": [
