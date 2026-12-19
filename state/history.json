@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "米の取引価格とGemini新モデル",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "Googleが新AIモデルGemini Heliumを発表",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "ヤフーID新規登録時のLINE連携は必須ではないと告知修正",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "headline",
+        "title": "政策金利引き上げを受け普通預金金利が0.6パーセントへ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "北海道東方沖で地震 後発地震注意情報を発表",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "令和8年産米の取引価格と流通動向から読み解く価格形成の構造",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "競合と差別化するポジショニングマップの2軸の選び方",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "日銀利上げ観測とClaude音声入力",
     "segments": [
