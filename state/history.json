@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "AI安全論と寡占のジレンマ、防衛費増額と最新テック",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "日本政府が防衛費を大幅増額、新安保3文書を閣議決定",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "ChatGPTが聞く話す見るに同時対応、新音声モデル提供開始",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "1Passwordが不正アクセスの調査結果を公表、保管庫流出はなし",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "ノジマのデータ分析システムに不正アクセス、最大1848万件漏えい",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "deep",
+        "title": "安全性か寡占化か：フロンティアAIモデルの研究制限と開発減速論",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "仕入れから現金回収までの日数を縮める「キャッシュ・コンバージョン・サイクル」の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "米の取引価格とGemini新モデル",
     "segments": [
