@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "会話データが広告を変えるAI対話の転換点",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "米中対立下の「ソブリンAI」と日本の針路",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "防衛大手がスタートアップと協業へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "南米メルコスールとのEPA交渉が停滞",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "福沢諭吉の手紙発見 家柄を重視した一面も",
+        "interest": "教養"
+      },
+      {
+        "kind": "deep",
+        "title": "会話データが広告を変える：Meta「Interests Connector」に見る対話型マーケティングの転換点",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "skill",
+        "title": "合意可能領域（ZOPA）の見極め方：価格の膠着を打破する交渉レンジの設計",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "AI安全論と寡占のジレンマ、防衛費増額と最新テック",
     "segments": [
