@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "名目GDP700兆円突破へ・脱脂粉乳過剰と生乳廃棄リスク",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "2026年度の名目GDPが初の700兆円突破見通し",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "MetaがパーソナルAI連携「Muse Network」を発表",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "EUのEV優遇措置が年内合意見送り、日本車への影響懸念",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "すかいらーくHDが「短時間正社員」制度を導入へ",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "deep",
+        "title": "廃棄リスクと過剰在庫に揺れる酪農：生乳需給調整システムの限界と打開策",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "成功事例の罠に惑わされない「生存者バイアス」の見抜き方",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "会話データが広告を変えるAI対話の転換点",
     "segments": [
