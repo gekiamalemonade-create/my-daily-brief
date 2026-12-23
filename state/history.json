@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "富士通の脱人月宣言とAI時代のIT調達",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "富士通の脱人月宣言",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "メルカリのMuse連携",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "ナスダック株価指数下落",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "米議会のAI半導体輸出規制",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "deep",
+        "title": "富士通の脱人月宣言とITサービスの価格モデル転換",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "限界利益と固定費・変動費の捉え方",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "名目GDP700兆円突破へ・脱脂粉乳過剰と生乳廃棄リスク",
     "segments": [
