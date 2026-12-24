@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "AI攻撃急増と自律防衛の最前線",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "水田除草ロボット「ミズニゴール」に熱視線",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "headline",
+        "title": "米中貿易摩擦の休戦を6か月間延長",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "来年度予算案が過去最大の151兆円余りに",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "トヨタが日産にハイブリッド技術の提携を打診",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "AIエージェント悪用攻撃の急増と自律型防御",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "STP分析の第一歩：セグメンテーションとターゲティングの基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "title": "富士通の脱人月宣言とAI時代のIT調達",
     "segments": [
