@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "令和9年度農水予算決定と物価上昇・テック動向",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "東京23区12月の消費者物価指数3.1％上昇",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "オランダ裁判所がメタのスマートグラス販売禁止の判断",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "メルカリモバイルが約2年4カ月で終了へ",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "アンソロピックのAIチーム数十万稼働と人間の監視課題",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "deep",
+        "title": "令和9年度農水予算と税制改正大綱に見る農業政策の転換点",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "skill",
+        "title": "相手の安値提示に呑まれないリ・アンカリングの技術",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "AI攻撃急増と自律防衛の最前線",
     "segments": [
