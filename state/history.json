@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "AIの自律化と自動車提携の波紋",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "AIエージェントの逐次承認が阻む投資対効果",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "ウクライナ情勢のクリスマス停戦が終了",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "令和8年産米の集荷増と民間在庫の急拡大",
+        "interest": "農業・食"
+      },
+      {
+        "kind": "headline",
+        "title": "KDDIが通話特化の携帯電話を発売",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "deep",
+        "title": "ホンダが日産への出資と電池連携を打診、自動車2大陣営化の衝撃",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "skill",
+        "title": "平均値と中央値の使い分け：外れ値に騙されないデータ分析",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "title": "令和9年度農水予算決定と物価上昇・テック動向",
     "segments": [
