@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "フィジカルAIと現場知の継承",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "協会けんぽ、来年度の平均保険料率9.9％で据え置きへ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "中国、米半導体輸出規制法に強い警告",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "フジッコ、通販サイトから顧客情報240万件余が流出",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "電通、AIで社内問い合わせをTeamsに一本化",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "deep",
+        "title": "「フィジカルAI」で現場知を継承できるか：IT・電機大手が挑む20兆円市場と日本の勝ち筋",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "1日1スキル：設備投資の費用化を捉える「減価償却」",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "AIの自律化と自動車提携の波紋",
     "segments": [
