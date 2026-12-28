@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "MCP対応と買い物サイト離れ",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "重要技術の国外提供に事前届け出制を検討",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "フリーBGMサイトがAI曲を禁止し好調",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "headline",
+        "title": "宮崎県知事選で東国原英夫氏が当選",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "headline",
+        "title": "グーグルがジェミニの暗号解読利用を制限",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "deep",
+        "title": "Webサイトを見ない買い物の到来とMCP対応",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "skill",
+        "title": "マーケティングミックス（4P）の整合性",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "title": "フィジカルAIと現場知の継承",
     "segments": [
