@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "食品値上げの前倒しと交渉の切り札",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "Claudeアプリの端末情報収集",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "円相場と地政学リスク",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "海南の家庭用品76社がAI活用",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "headline",
+        "title": "古いiOS狙う攻撃の急増",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "deep",
+        "title": "食品値上げの前倒しと流通の実態",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "skill",
+        "title": "BATNAの準備",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "MCP対応と買い物サイト離れ",
     "segments": [
