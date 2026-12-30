@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "AI自律運営の現在地と相関と因果の罠",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "GoogleのAIモデルコード流出",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "米のキューバ攻撃受け国連安保理会合",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "イトーヨーカ堂が中国事業の経営権売却へ",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "選挙中のSNS偽情報対策指針が施行へ",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "deep",
+        "title": "自律型AIエージェントのEC長期運用",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "相関関係と因果関係の違い",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "title": "食品値上げの前倒しと交渉の切り札",
     "segments": [
