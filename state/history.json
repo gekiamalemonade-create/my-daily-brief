@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "大納会最高値とAIファン創作の現在地",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "日経平均株価が年末終値で過去最高値を更新",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "headline",
+        "title": "草津白根山の本白根山で噴火警戒レベル2へ引き上げ",
+        "interest": "地方創生・観光"
+      },
+      {
+        "kind": "headline",
+        "title": "パスキー対応サイトの安全基準実装に課題",
+        "interest": "EC・越境EC"
+      },
+      {
+        "kind": "headline",
+        "title": "AIリアルタイム音声翻訳の進化と運用の課題",
+        "interest": "英語・海外"
+      },
+      {
+        "kind": "deep",
+        "title": "AI生成の非公式続編が揺るがすファンエコノミー",
+        "interest": "マーケ・SNS"
+      },
+      {
+        "kind": "skill",
+        "title": "損益分岐点と安全余裕率の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "title": "AI自律運営の現在地と相関と因果の罠",
     "segments": [
