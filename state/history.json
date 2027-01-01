@@ -1,5 +1,41 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "価格転嫁と賃上げの行方とAI情報流出",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "未成年のつみたてNISAが1月から利用可能に",
+        "interest": "投資・資産形成"
+      },
+      {
+        "kind": "headline",
+        "title": "経団連会長 中小賃上げへ大企業から価格転嫁の働きかけを",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "headline",
+        "title": "Googleのテスト環境不正アクセスで次世代Geminiのコード窃取",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "高市首相 年頭所感で責任ある積極財政元年を表明",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "大企業からの価格転嫁の仕組みとサプライチェーン賃上げの条件",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "skill",
+        "title": "固定費と変動費を見極める原価構成の基本",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "title": "大納会最高値とAIファン創作の現在地",
     "segments": [
