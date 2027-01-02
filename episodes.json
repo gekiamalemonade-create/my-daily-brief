@@ -1,0 +1,2790 @@
+[
+  {
+    "id": "20270102",
+    "date": "2027-01-02",
+    "pub": "2027-01-02T10:40:16+09:00",
+    "title": "AI実装のコスト管理と世界情勢",
+    "summary": "緊迫する中東情勢やGrok 5の発表、はがき値上げなどを整理。深掘りでは膨らむAIコストへの投資判断軸を取り上げ、スキルでは交渉のファーストオファー技術を解説します。",
+    "mp3": "20270102-104016.mp3",
+    "bytes": 3564517,
+    "duration": 445.5,
+    "guid": "ken-s-daily-brief-20270102-104016",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "アメリカとイスラエルがイラン攻撃、報復も発生",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+            "date": "2027-01-02"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "SpaceXSIがGrok 5を発表、コスト低減もアピール",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "日本郵便がはがき料金を120円へ値上げ検討",
+        "interest": "中小企業・価格転嫁",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "今年の日本経済は設備投資が牽引も個人消費は慎重",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "ことしの日本経済 緩やかな成長見通し 個人消費は見方分かれる",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20270101de00168",
+            "date": "2027-01-02"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "膨らむAIコストをどう抑えるか、投資判断の軸",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S6",
+            "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+            "publisher": "ITmedia",
+            "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+            "date": "2027-01-02"
+          },
+          {
+            "id": "S5",
+            "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+            "date": "2027-01-02"
+          },
+          {
+            "id": "S2",
+            "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "先手を打って主導権を握るファーストオファーの技術",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
+            "date": "2027-01-02"
+          },
+          {
+            "id": "S3",
+            "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20270101de99989",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 53,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本のすべての記述が提供された証拠記事および設定情報と正確に一致しており、事実関係の誤りや誇張は見られませんでした。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20270101",
+    "date": "2027-01-01",
+    "pub": "2027-01-01T10:39:56+09:00",
+    "title": "価格転嫁と賃上げの行方とAI情報流出",
+    "summary": "新年最初のブリーフは、経団連会長が言及した大企業からの価格転嫁と賃上げの構造、グーグルの次世代AIモデル流出事案などを深掘りします。",
+    "mp3": "20270101-103956.mp3",
+    "bytes": 4070048,
+    "duration": 508.7,
+    "guid": "ken-s-daily-brief-20270101-103956",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "未成年のつみたてNISAが1月から利用可能に",
+        "interest": "投資・資産形成",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "「こどもNISA」 1月から開始へ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99628",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "経団連会長 中小賃上げへ大企業から価格転嫁の働きかけを",
+        "interest": "中小企業・価格転嫁",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "Googleのテスト環境不正アクセスで次世代Geminiのコード窃取",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+            "publisher": "インプレス",
+            "url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "高市首相 年頭所感で責任ある積極財政元年を表明",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "高市首相 年頭所感“責任ある積極財政元年”",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "大企業からの価格転嫁の仕組みとサプライチェーン賃上げの条件",
+        "interest": "中小企業・価格転嫁",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "経団連会長“中小賃上げへ 大企業から価格転嫁働きかけを”",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99798",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "固定費と変動費を見極める原価構成の基本",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業判断への示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 55,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本内のすべての事実関係、日付、固有名詞、出典情報は提供された証拠および本人の取り組み情報と正確に合致しており、問題は見当たりません。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261231",
+    "date": "2026-12-31",
+    "pub": "2026-12-31T10:19:17+09:00",
+    "title": "大納会最高値とAIファン創作の現在地",
+    "summary": "日経平均は6万1000円台で2026年の取引を終了。深掘りではファンが生成AIでアニメの続きを作る問題からIPと共創の境界線を考察。スキルでは損益分岐点と安全余裕率を解説します。",
+    "mp3": "20261231-101917.mp3",
+    "bytes": 3838917,
+    "duration": 479.8,
+    "guid": "ken-s-daily-brief-20261231-101917",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+            "date": "2026-12-30"
+          },
+          {
+            "id": "S2",
+            "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+            "date": "2026-12-31"
+          },
+          {
+            "id": "S3",
+            "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+            "date": "2026-12-30"
+          },
+          {
+            "id": "S4",
+            "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+            "date": "2026-12-30"
+          },
+          {
+            "id": "S5",
+            "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "日経平均株価が年末終値で過去最高値を更新",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "草津白根山の本白根山で噴火警戒レベル2へ引き上げ",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "パスキー対応サイトの安全基準実装に課題",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "AIリアルタイム音声翻訳の進化と運用の課題",
+        "interest": "英語・海外",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "AI生成の非公式続編が揺るがすファンエコノミー",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "損益分岐点と安全余裕率の基本",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 51,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本の全内容について証拠記事および前提条件と照合した結果、日付や数値、固有名詞を含めすべて正確に整合しており、修正すべき点はありませんでした。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261230",
+    "date": "2026-12-30",
+    "pub": "2026-12-30T10:36:45+09:00",
+    "title": "AI自律運営の現在地と相関と因果の罠",
+    "summary": "GoogleのAIコード流出や安保理の動きを解説。深掘りではAIによるEC長期運営研究を検証し、スキルでは相関と因果の違いを学びます。",
+    "mp3": "20261230-103645.mp3",
+    "bytes": 3669852,
+    "duration": 458.7,
+    "guid": "ken-s-daily-brief-20261230-103645",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "GoogleのAIモデルコード流出",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "米のキューバ攻撃受け国連安保理会合",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+            "date": "2026-12-30"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "イトーヨーカ堂が中国事業の経営権売却へ",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261229de99313",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "選挙中のSNS偽情報対策指針が施行へ",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "選挙中のSNS偽情報対策 指針施行へ 専門家“実効性確保を”",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261229de99248",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "自律型AIエージェントのEC長期運用",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "相関関係と因果関係の違い",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 57,
+      "fixed": 2,
+      "removed": 0,
+      "summary": "ニュース各項目は正確にまとめられていましたが、深掘りコーナー（S5）において証拠にない「広告運用」や「広告費の使いすぎ」に関する言及があったため、証拠の記述（仕入れ・価格交渉・資金管理や、詐欺被害・資金ショートによる破産など）に合わせて修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261229",
+    "date": "2026-12-29",
+    "pub": "2026-12-29T12:13:08+09:00",
+    "title": "食品値上げの前倒しと交渉の切り札",
+    "summary": "2026年12月29日火曜日。AIアプリの情報収集モジュール問題、円相場の動向などを報じた後、消費税減税を前に前倒しされる食品値上げの背景と価格転嫁の戦略を深掘りします。スキルはBATNAの活用法。",
+    "mp3": "20261229-121308.mp3",
+    "bytes": 2104384,
+    "duration": 263.0,
+    "guid": "ken-s-daily-brief-20261229-121308",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "Claudeアプリの端末情報収集",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "円相場と地政学リスク",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "円相場 1ドル＝162円台半ばで推移 地政学リスクへの懸念も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261229de99174",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "海南の家庭用品76社がAI活用",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "古いiOS狙う攻撃の急増",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "食品値上げの前倒しと流通の実態",
+        "interest": "中小企業・価格転嫁",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+            "date": "2026-12-29"
+          },
+          {
+            "id": "S6",
+            "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261228de99079",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "BATNAの準備",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "事業への示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 31,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本に記載されたすべての事実・数値・固有名詞・因果関係および出典情報は提供された証拠と完全に一致しており、誤りや過度な断定は見当たりません。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261228",
+    "date": "2026-12-28",
+    "pub": "2026-12-28T09:15:59+09:00",
+    "title": "MCP対応と買い物サイト離れ",
+    "summary": "ふるさと納税「あとふる」のMCP対応から、Webサイトを見ずにAIで買うエージェントコマースの時代を読み解きます。",
+    "mp3": "20261228-091559.mp3",
+    "bytes": 4001698,
+    "duration": 500.1,
+    "guid": "ken-s-daily-brief-20261228-091559",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "重要技術の国外提供に事前届け出制を検討",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "フリーBGMサイトがAI曲を禁止し好調",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "宮崎県知事選で東国原英夫氏が当選",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "グーグルがジェミニの暗号解読利用を制限",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "Webサイトを見ない買い物の到来とMCP対応",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+            "publisher": "ITmedia",
+            "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "マーケティングミックス（4P）の整合性",
+        "interest": "スキル",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+            "publisher": "ITmedia",
+            "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+            "publisher": "ITmedia",
+            "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+            "date": "2026-12-28"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 72,
+      "fixed": 3,
+      "removed": 0,
+      "summary": "Googleの暗号解読制限に関する方針発表の表現を正確な形に修正しました。また、電算の「あとふるMCP」について、実際の機能（レシート利用可否の判定や試算）と乖離していた説明を証拠に沿うよう修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261227",
+    "date": "2026-12-27",
+    "pub": "2026-12-27T09:07:59+09:00",
+    "title": "フィジカルAIと現場知の継承",
+    "summary": "米半導体規制と中国の反発、フジッコの情報流出など重要動向を整理。深掘りでは日立や富士通が挑む20兆円市場のフィジカルAIを取り上げます。スキルは設備投資と現金のズレを捉える減価償却を解説します。",
+    "mp3": "20261227-090759.mp3",
+    "bytes": 4926643,
+    "duration": 615.8,
+    "guid": "ken-s-daily-brief-20261227-090759",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "協会けんぽ、来年度の平均保険料率9.9％で据え置きへ",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "協会けんぽ 来年度の全国平均保険料率9.9％で据え置きへ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261226de98022",
+            "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "中国、米半導体輸出規制法に強い警告",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "中国、「世界経済に大混乱」招くと警告 アメリカの半導体輸出規制法が成立すれば",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/c62kkxn188wlo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "フジッコ、通販サイトから顧客情報240万件余が流出",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "電通、AIで社内問い合わせをTeamsに一本化",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+            "date": "2026-12-27"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "「フィジカルAI」で現場知を継承できるか：IT・電機大手が挑む20兆円市場と日本の勝ち筋",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+            "date": "2026-12-27"
+          },
+          {
+            "id": "S6",
+            "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+            "date": "2026-12-27"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "1日1スキル：設備投資の費用化を捉える「減価償却」",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "神戸 食品メーカー「フジッコ」 240万件余の顧客情報流出",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261225de97902",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 62,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本のすべての記述が提供された証拠および各種設定と整合しており、事実関係の誤認や過度な断定は見当たりませんでした。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261226",
+    "date": "2026-12-26",
+    "pub": "2026-12-26T09:34:28+09:00",
+    "title": "AIの自律化と自動車提携の波紋",
+    "summary": "AIエージェント活用の壁や米の在庫急増、ホンダによる日産への出資打診など最新動向を解説。外れ値に惑わされないデータ分析スキルもお届けします。",
+    "mp3": "20261226-093428.mp3",
+    "bytes": 3185219,
+    "duration": 398.1,
+    "guid": "ken-s-daily-brief-20261226-093428",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "AIエージェントの逐次承認が阻む投資対効果",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+            "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ウクライナ情勢のクリスマス停戦が終了",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "「クリスマス停戦」終了 激しい戦闘の再開懸念も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261226de97922",
+            "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "令和8年産米の集荷増と民間在庫の急拡大",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "令和8年11月の米穀流通の動向（集荷、販売、民間在庫）",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/nousan/kikaku/261225.html",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "KDDIが通話特化の携帯電話を発売",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン”",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "ホンダが日産への出資と電池連携を打診、自動車2大陣営化の衝撃",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+            "date": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "平均値と中央値の使い分け：外れ値に騙されないデータ分析",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "ケンへの示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 61,
+      "fixed": 2,
+      "removed": 9,
+      "summary": "ホンダと日産の連携報道（S5）に記載のないサプライチェーンや業界再編に関する推測・独自解説（L35〜L43）を除去し、調査の主語のズレ（L8）および前後の会話のつながり（L34）を証拠に合わせて修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261225",
+    "date": "2026-12-25",
+    "pub": "2026-12-25T09:45:26+09:00",
+    "title": "令和9年度農水予算決定と物価上昇・テック動向",
+    "summary": "12月の東京物価3.1％上昇やメタ製品の販売禁止、メルカリモバイル撤退など最新動向を整理。深掘りでは本日発表の令和9年度農林水産予算概算決定と税制改正大綱から米農業への影響を分析し、交渉で主導権を取り戻すリ・アンカリング技術を解説します。",
+    "mp3": "20261225-094526.mp3",
+    "bytes": 4772234,
+    "duration": 596.4,
+    "guid": "ken-s-daily-brief-20261225-094526",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "東京23区12月の消費者物価指数3.1％上昇",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "東京23区 12月の消費者物価指数 前年同月比3.1％上昇",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261225de97285",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "オランダ裁判所がメタのスマートグラス販売禁止の判断",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261225de97270",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "メルカリモバイルが約2年4カ月で終了へ",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "“ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "アンソロピックのAIチーム数十万稼働と人間の監視課題",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "令和9年度農水予算と税制改正大綱に見る農業政策の転換点",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "令和9年度税制改正の大綱における農林水産関係事項について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/keiei/tyosei/261225.html",
+            "date": "2026-12-25"
+          },
+          {
+            "id": "S6",
+            "title": "令和9年度農林水産関係予算概算決定について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/kanbo/yosan/261225_1.html",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "相手の安値提示に呑まれないリ・アンカリングの技術",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "令和9年度税制改正の大綱における農林水産関係事項について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/keiei/tyosei/261225.html",
+            "date": "2026-12-25"
+          },
+          {
+            "id": "S6",
+            "title": "令和9年度農林水産関係予算概算決定について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/kanbo/yosan/261225_1.html",
+            "date": "2026-12-25"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 62,
+      "fixed": 9,
+      "removed": 0,
+      "summary": "ヘッドライン各項目（物価、メタ、メルカリモバイル、アンソロピック）は証拠と正確に一致していましたが、深掘りコーナーにおける農水省の予算概算決定（S6）および税制改正大綱（S5）の解説部分で、証拠にないスマート農業や輸出・EC支援などの記述が見られたため、公表資料の事実に即した内容に修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261224",
+    "date": "2026-12-24",
+    "pub": "2026-12-24T09:48:14+09:00",
+    "title": "AI攻撃急増と自律防衛の最前線",
+    "summary": "AIエージェントを悪用したサイバー攻撃が急増する中、自律的な防衛技術が登場。水田除草ロボや米中貿易摩擦の休戦延長などの最新ニュースと、マーケティングの基礎であるセグメンテーションとターゲティングの実践法を解説します。",
+    "mp3": "20261224-094814.mp3",
+    "bytes": 4414437,
+    "duration": 551.7,
+    "guid": "ken-s-daily-brief-20261224-094814",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "水田除草ロボット「ミズニゴール」に熱視線",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "米中貿易摩擦の休戦を6か月間延長",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261224de96602",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "来年度予算案が過去最大の151兆円余りに",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "トヨタが日産にハイブリッド技術の提携を打診",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261223de96477",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "AIエージェント悪用攻撃の急増と自律型防御",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+            "date": "2026-12-24"
+          },
+          {
+            "id": "S6",
+            "title": "Bringing real-time security oversight to AI agents",
+            "publisher": "Google DeepMind",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "STP分析の第一歩：セグメンテーションとターゲティングの基本",
+        "interest": "スキル",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+            "date": "2026-12-24"
+          },
+          {
+            "id": "S1",
+            "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 65,
+      "fixed": 1,
+      "removed": 0,
+      "summary": "全体として証拠に基づき正確に記述されていますが、L34に証拠にない「ミリ秒単位」という表現が含まれていたため修正を行いました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261223",
+    "date": "2026-12-23",
+    "pub": "2026-12-23T09:45:22+09:00",
+    "title": "富士通の脱人月宣言とAI時代のIT調達",
+    "summary": "AIの普及で進む富士通の脱人月宣言を軸に、ITサービスの新しい価格モデルを解説。あわせて限界利益と固定費・変動費の考え方を学び、価格設定の判断力を養います。",
+    "mp3": "20261223-094522.mp3",
+    "bytes": 2934452,
+    "duration": 366.7,
+    "guid": "ken-s-daily-brief-20261223-094522",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+            "date": "2026-12-23"
+          },
+          {
+            "id": "S2",
+            "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S3",
+            "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+            "date": "2026-12-23"
+          },
+          {
+            "id": "S4",
+            "title": "米議会、AI半導体の輸出規制強化法案を可決 エヌビディアのスキャンダル受け",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "富士通の脱人月宣言",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+            "date": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "メルカリのMuse連携",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ナスダック株価指数下落",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261223de96041",
+            "date": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "米議会のAI半導体輸出規制",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "米議会、AI半導体の輸出規制強化法案を可決 エヌビディアのスキャンダル受け",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/cjy55ylvyqv5o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "富士通の脱人月宣言とITサービスの価格モデル転換",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+            "date": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "限界利益と固定費・変動費の捉え方",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 33,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本の全行を証拠と照合した結果、事実と異なる記載や裏付けのない箇所はなく、すべて正確に一致しているため修正や削除の必要はありません。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261222",
+    "date": "2026-12-22",
+    "pub": "2026-12-22T11:24:18+09:00",
+    "title": "名目GDP700兆円突破へ・脱脂粉乳過剰と生乳廃棄リスク",
+    "summary": "2026年度の名目GDPが初の700兆円突破見通し。Metaの自律連携エージェントやEUのEV優遇見送り、すかいらーく短時間正社員などを解説。深掘りでは年末年始に懸念される脱脂粉乳の在庫増と生乳廃棄問題、スキルでは生存者バイアスを学びます。",
+    "mp3": "20261222-112418.mp3",
+    "bytes": 4782482,
+    "duration": 597.7,
+    "guid": "ken-s-daily-brief-20261222-112418",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "2026年度の名目GDP 初の700兆円突破の見通し",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95384",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S2",
+            "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S3",
+            "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S4",
+            "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S5",
+            "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "2026年度の名目GDPが初の700兆円突破見通し",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "2026年度の名目GDP 初の700兆円突破の見通し",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95384",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "MetaがパーソナルAI連携「Muse Network」を発表",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "EUのEV優遇措置が年内合意見送り、日本車への影響懸念",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261222de95425",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "すかいらーくHDが「短時間正社員」制度を導入へ",
+        "interest": "中小企業・価格転嫁",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95364",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "廃棄リスクと過剰在庫に揺れる酪農：生乳需給調整システムの限界と打開策",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "成功事例の罠に惑わされない「生存者バイアス」の見抜き方",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+            "date": "2026-12-22"
+          },
+          {
+            "id": "S5",
+            "title": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261221de95396",
+            "date": "2026-12-22"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 54,
+      "fixed": 5,
+      "removed": 0,
+      "summary": "脱脂粉乳と生乳廃棄に関する報道（S5）の内容を超えた記述（L27、L29、L31）や、出典IDがない行に具体的な固有名詞や数字が含まれていたスキル解説（L41、L45）について、証拠の範囲や事実を含まない表現への修正を行いました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261221",
+    "date": "2026-12-21",
+    "pub": "2026-12-21T08:50:40+09:00",
+    "title": "会話データが広告を変えるAI対話の転換点",
+    "summary": "MetaのAI対話データを広告に活用する動きから対話型マーケティングの変化を深掘り。ソブリンAIや防衛協業などの重要ニュースに加え、交渉を前に進める合意可能領域の見極め方を解説します。",
+    "mp3": "20261221-085040.mp3",
+    "bytes": 3597760,
+    "duration": 449.6,
+    "guid": "ken-s-daily-brief-20261221-085040",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "米中対立下の「ソブリンAI」と日本の針路",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "防衛大手がスタートアップと協業へ",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "「新しい戦い方」対応へ 防衛大手がスタートアップと協業も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261220de94721",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "南米メルコスールとのEPA交渉が停滞",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "南米とのEPA交渉 実質的な協議に入れない状況続く",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261220de94754",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "福沢諭吉の手紙発見 家柄を重視した一面も",
+        "interest": "教養",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "福沢諭吉が家族に宛てた手紙発見 過保護で家風重視の一面も",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261220de94730",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "会話データが広告を変える：Meta「Interests Connector」に見る対話型マーケティングの転換点",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+            "date": "2026-12-21"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "合意可能領域（ZOPA）の見極め方：価格の膠着を打破する交渉レンジの設計",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenのビジネスへの示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 67,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本のすべての事実関係、日付、固有名詞、数字は提示された各証拠の記載と正確に一致しており、修正が必要な箇所はありません。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261220",
+    "date": "2026-12-20",
+    "pub": "2026-12-20T08:31:09+09:00",
+    "title": "AI安全論と寡占のジレンマ、防衛費増額と最新テック",
+    "summary": "日本の安保3文書改定やOpenAIの新音声モデルなどの重要ニュースを整理。深掘りではフロンティアAIモデルの研究制限と開発減速論を検証し、スキルではCCCの基本を解説します。",
+    "mp3": "20261220-083109.mp3",
+    "bytes": 4434529,
+    "duration": 554.2,
+    "guid": "ken-s-daily-brief-20261220-083109",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "日本政府が防衛費を大幅増額、新安保3文書を閣議決定",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "日本が防衛費を大幅増額 「強い危機感の下」で決定と高市首相",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ChatGPTが聞く話す見るに同時対応、新音声モデル提供開始",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "ChatGPTが「聞く・話す・見る」を同時に対応 新音声モデル「GPT‑Live‑1.2」",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2166316.html",
+            "date": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "1Passwordが不正アクセスの調査結果を公表、保管庫流出はなし",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+            "date": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ノジマのデータ分析システムに不正アクセス、最大1848万件漏えい",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+            "date": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "安全性か寡占化か：フロンティアAIモデルの研究制限と開発減速論",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+            "date": "2026-12-20"
+          },
+          {
+            "id": "S6",
+            "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+            "date": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "仕入れから現金回収までの日数を縮める「キャッシュ・コンバージョン・サイクル」の基本",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenのビジネスへの示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 63,
+      "fixed": 2,
+      "removed": 0,
+      "summary": "番組名の明らかな誤字と、安全保障関連文書における施策の記載元の混同について修正を行いました。その他の事実関係や各数値、固有名詞は証拠と整合しています。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261219",
+    "date": "2026-12-19",
+    "pub": "2026-12-19T08:53:56+09:00",
+    "title": "米の取引価格とGemini新モデル",
+    "summary": "Googleの新AIモデルやLINEヤフーの告知修正、普通預金金利の引き上げを解説。深掘りでは農水省の最新データから米の流通動向を読み解き、競合と差別化するポジショニングマップの軸選びを学びます。",
+    "mp3": "20261219-085356.mp3",
+    "bytes": 3919990,
+    "duration": 489.9,
+    "guid": "ken-s-daily-brief-20261219-085356",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "Googleが新AIモデルGemini Heliumを発表",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+            "date": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ヤフーID新規登録時のLINE連携は必須ではないと告知修正",
+        "interest": "マーケ・SNS",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "政策金利引き上げを受け普通預金金利が0.6パーセントへ",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "普通預金金利は0.6%に 1%超えなど独自優待キャンペーンも",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2166191.html",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "北海道東方沖で地震 後発地震注意情報を発表",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+            "date": "2026-12-19"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "令和8年産米の取引価格と流通動向から読み解く価格形成の構造",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "令和8年産米の相対取引価格・数量について（令和8年11月）",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/nousan/kikaku/261218.html",
+            "date": "2026-12-18"
+          },
+          {
+            "id": "S6",
+            "title": "米に関するマンスリーレポート（令和8年12月号）の公表について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "競合と差別化するポジショニングマップの2軸の選び方",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "令和8年産米の相対取引価格・数量について（令和8年11月）",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/nousan/kikaku/261218.html",
+            "date": "2026-12-18"
+          },
+          {
+            "id": "S6",
+            "title": "米に関するマンスリーレポート（令和8年12月号）の公表について",
+            "publisher": "農林水産省",
+            "url": "https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 51,
+      "fixed": 4,
+      "removed": 0,
+      "summary": "Googleの新モデル発表の日時表記（現地時間）の誤りを正したほか、農水省の米取引データに関して証拠にない生産コスト高騰や独自調査への言及を、公表された実際の数値や施策趣旨に沿うよう修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261218",
+    "date": "2026-12-18",
+    "pub": "2026-12-18T08:53:07+09:00",
+    "title": "日銀利上げ観測とClaude音声入力",
+    "summary": "日銀が政策金利を1.5パーセント程度へ引き上げる見通しとなった背景と影響を深掘り。Claudeの全アプリ音声入力やPayPayの訪日客対応強化、税制改正大綱、標準偏差を活用した事業リスク管理のスキルまで解説します。",
+    "mp3": "20261218-085307.mp3",
+    "bytes": 4431784,
+    "duration": 553.9,
+    "guid": "ken-s-daily-brief-20261218-085307",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "ClaudeがPC全アプリでの音声入力に対応",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "PayPayが海外決済15サービスと連携強化",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "PayPay、Googleウォレット(海外QR決済)やWiseなど訪日客対応を強化",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2165815.html",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "地方税収格差の是正へ税制改正大綱が決定",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "NYダウが1057ドル急騰",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "政策金利1.5％時代へ：日銀利上げ観測の背景と影響",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "日銀 金融政策決定会合2日目 利上げを決定か",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+            "date": "2026-12-18"
+          },
+          {
+            "id": "S6",
+            "title": "11月の消費者物価指数 去年の同じ月に比べて2.6％上昇",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de93417",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "標準偏差で捉えるビジネスのリスク",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "PayPay、Googleウォレット(海外QR決済)やWiseなど訪日客対応を強化",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2165815.html",
+            "date": "2026-12-18"
+          },
+          {
+            "id": "S5",
+            "title": "日銀 金融政策決定会合2日目 利上げを決定か",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 62,
+      "fixed": 1,
+      "removed": 0,
+      "summary": "全体として証拠に基づき正確に記述されていましたが、L32で証拠内に記載のない発表主体（総務省）への言及があったため修正を行いました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261217",
+    "date": "2026-12-17",
+    "pub": "2026-12-17T10:37:12+09:00",
+    "title": "日銀の利上げ判断と対話型AIの新展開",
+    "summary": "日銀の金融政策決定会合と利上げ判断の影響を深掘り。グーグルの全二重AIや米4州のAI提訴、税理士によるAI内製化などのニュースと、データ分析の基本となる標準偏差の活用法をお届けします。",
+    "mp3": "20261217-103712.mp3",
+    "bytes": 3565362,
+    "duration": 445.6,
+    "guid": "ken-s-daily-brief-20261217-103712",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "グーグルが全二重AIモデルを発表",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "東京と地方の税収格差で首相と知事が会談へ",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "東京と地方の税収格差 高市首相と小池知事が会談 調整大詰め",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "米4州がAI開発企業を提訴",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "アメリカ4州がAI開発企業を提訴「安全性確認まで開発停止を」",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261217de92775",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "税理士がAIで記帳システムを自作",
+        "interest": "起業",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "日銀の追加利上げ判断とその波及",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "標準偏差の基本と平均値の罠の回避",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 68,
+      "fixed": 1,
+      "removed": 0,
+      "summary": "全体として証拠に基づき正確に記述されていますが、税理士事務所によるツールの契約見直し内容（市販SaaSは解約ではなく契約縮小）に1箇所齟齬があったため修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261216",
+    "date": "2026-12-16",
+    "pub": "2026-12-16T18:20:42+09:00",
+    "title": "AI自律経営の現在地と交渉技術",
+    "summary": "AIによる会社経営実験の教訓から、ChatGPTの新機能、訪日客動向、株主提案による役員解任、生ハム輸入再開まで解説。値引き要求に対処する条件交換の技術も紹介します。",
+    "mp3": "20261216-182042.mp3",
+    "bytes": 4295946,
+    "duration": 536.9,
+    "guid": "ken-s-daily-brief-20261216-182042",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "ChatGPTのエージェントdotがメール対応を拡大",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "11月の訪日外国人旅行者は362万人余で過去最高",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "11月の外国人旅行者は362万人余 韓国などが全体押し上げ",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261216de92540",
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "宝ホールディングスで米ファンド提案の社外取解任が可決",
+        "interest": "投資・資産形成",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "宝HD臨時株主総会 社外取締役1人を解任 米投資ファンド提案",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261216de92485",
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "イタリア産生ハムが2027年にも輸入再開へ",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "イタリア産生ハム 2027年にも輸入再開へ 農林水産省",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261215de91595",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "AIエージェントだけで会社経営は成立するか：自律型企業実験に見る起業の現在地",
+        "interest": "起業",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+            "date": "2026-12-16"
+          },
+          {
+            "id": "S1",
+            "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "値引き要求にそのまま応じない「条件交換」の交渉技術",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+            "date": "2026-12-16"
+          },
+          {
+            "id": "S5",
+            "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+            "date": "2026-12-16"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "クロージング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 69,
+      "fixed": 2,
+      "removed": 0,
+      "summary": "ニュースヘッドラインやスキルの内容は証拠と一致していましたが、深掘りコーナーにおいてAIの会社運営実験の支出理由や実験結果（全社赤字、直面したインフラの壁）について証拠にない表現が含まれていたため修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261214",
+    "date": "2026-12-14",
+    "pub": "2026-12-14T18:10:20+09:00",
+    "title": "食品ロスを価値に変えるフードシェアリング設計",
+    "summary": "ローソンのフードシェアリング実証実験から、値引き販売に頼らない在庫収益化の仕組みを深掘り。日銀短観や松屋銀座のステーブルコイン決済、Azure障害などの最新ニュースに加え、粗利とプロダクトミックスの基礎知識をお届けします。",
+    "mp3": "20261214-181020.mp3",
+    "bytes": 4327109,
+    "duration": 540.8,
+    "guid": "ken-s-daily-brief-20261214-181020",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "日銀が12月の全国企業短期経済観測調査を発表",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "短観（12月）＜概要、要旨＞",
+            "publisher": "日本銀行",
+            "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "松屋銀座でステーブルコイン決済の実証実験が開始",
+        "interest": "EC・越境EC",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164563.html",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "マイクロソフトのアジュールで大規模障害が発生し復旧",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "イスラエル新外相がガザの現状を人道的悲劇と表明",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "イスラエル新外相、ガザ住民の苦しみは「人道的な悲劇」と 前政権から大きな転換",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/cqr7gd4x2ln2o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "食品ロス削減と収益化の両立：ローソン×Too Good To Goが挑むフードシェアリングの設計",
+        "interest": "農業・食",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "ローソン、クリスマスの“期限間近スイーツ”詰合せで半額に",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164545.html",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "売上高の罠から抜け出す「粗利」の基本とプロダクトミックス",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 64,
+      "fixed": 4,
+      "removed": 0,
+      "summary": "ニュース各項目は日付や数値を含め証拠に忠実にまとめられていますが、ローソンの施策に関して証拠にない「実証実験」「サプライズバッグ方式」「開けてからのお楽しみ」といった表現が見られたため修正しました。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261213",
+    "date": "2026-12-13",
+    "pub": "2026-12-13T00:04:50+09:00",
+    "title": "GPT-6.3登場と自律型AI",
+    "summary": "OpenAIの新モデルGPT-6.3 Astraの自律稼働とコスト変化を深掘り。原油下落やアクアライン料金改定などのニュース、施策を見極めるA/Bテストの基礎もお届けします。",
+    "mp3": "20261213-000450.mp3",
+    "bytes": 5070828,
+    "duration": 633.8,
+    "guid": "ken-s-daily-brief-20261213-000450",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "WTI原油先物が75ドル台に下落",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "サントリーが代替システムで出荷再開",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90540",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "東京湾アクアラインの時間帯別料金が見直しへ",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "東京湾アクアライン、混雑時間帯の割引廃止へ ピーク時は1960円",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164170.html",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "ウクライナとロシアが一時停戦を支持",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "ウクライナとロシア、一時停戦を支持 クリスマスと新年に合わせトランプ氏が働きかけ",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/c5wy4mxjrmnzo?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "OpenAI「GPT-6.3 Astra」登場：自律稼働とコスト激変",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S6",
+            "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+            "date": "2026-12-12"
+          },
+          {
+            "id": "S5",
+            "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "施策の効果を見極める「A/Bテスト」と統計的有意性の基本",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの事業への示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+            "date": "2026-12-12"
+          },
+          {
+            "id": "S6",
+            "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+            "date": "2026-12-12"
+          },
+          {
+            "id": "S1",
+            "title": "WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
+            "date": "2026-12-12"
+          },
+          {
+            "id": "S3",
+            "title": "東京湾アクアライン、混雑時間帯の割引廃止へ ピーク時は1960円",
+            "publisher": "インプレス",
+            "url": "https://www.watch.impress.co.jp/docs/news/2164170.html",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 59,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "台本のすべての記述が提供された証拠記事および前提情報と正確に合致しており、事実関係の誤りや誇張は見当たりません。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  },
+  {
+    "id": "20261212",
+    "date": "2026-12-12",
+    "pub": "2026-12-12T00:45:04+09:00",
+    "title": "Ken's Daily Brief 20261212",
+    "summary": "2026年12月12日のヘッドラインは食料品消費税減税法案、Geminiエージェント、Kotoba Technologies買収、イスラエル新首相就任。深掘りは京都市バスの二重価格と価格戦略について。",
+    "mp3": "20261212-004504.mp3",
+    "bytes": 2360153,
+    "duration": 294.9,
+    "guid": "ken-s-daily-brief-20261212-004504",
+    "segments": [
+      {
+        "kind": "opening",
+        "title": "オープニング",
+        "interest": "",
+        "sources": []
+      },
+      {
+        "kind": "headline",
+        "title": "食料品消費税減税法案が参院特別委で否決",
+        "interest": "日本の経済・金融",
+        "sources": [
+          {
+            "id": "S1",
+            "title": "参院特別委 食料品の消費税減税関連法案 否決 法案の行方は",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261211de90443",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "GoogleがGeminiエージェントの提供開始",
+        "interest": "AI・テック",
+        "sources": [
+          {
+            "id": "S2",
+            "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+            "publisher": "ITmedia",
+            "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "音声AIスタートアップKotobaの買収とGENIACの成果",
+        "interest": "起業",
+        "sources": [
+          {
+            "id": "S3",
+            "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
+            "publisher": "ITmedia",
+            "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "headline",
+        "title": "イスラエル新首相にアイゼンコット氏が就任",
+        "interest": "世界情勢",
+        "sources": [
+          {
+            "id": "S4",
+            "title": "イスラエル新首相にアイゼンコット氏 ネタニヤフ氏が退陣",
+            "publisher": "BBC",
+            "url": "https://www.bbc.com/japanese/articles/c8dx1d46dkg5o?at_medium=RSS&at_campaign=rss",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "deep",
+        "title": "京都市バスで合憲判断の二重価格：オーバーツーリズム対策と価格戦略の実際",
+        "interest": "地方創生・観光",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "国交相 京都市のバス二重価格「差別的取り扱いにあたらず」",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261211de90446",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "skill",
+        "title": "顧客の「高い」を乗り越えるリフレーミングと条件分解の技術",
+        "interest": "スキル",
+        "sources": []
+      },
+      {
+        "kind": "takeaway",
+        "title": "Kenの取り組みへの示唆",
+        "interest": "",
+        "sources": [
+          {
+            "id": "S5",
+            "title": "国交相 京都市のバス二重価格「差別的取り扱いにあたらず」",
+            "publisher": "NHK",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261211de90446",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "kind": "closing",
+        "title": "エンディング",
+        "interest": "",
+        "sources": []
+      }
+    ],
+    "factcheck": {
+      "checked_lines": 29,
+      "fixed": 0,
+      "removed": 0,
+      "summary": "すべての行が証拠および本人の取り組みの内容と一致しており、修正や削除が必要な問題は見つかりませんでした。"
+    },
+    "usage_note": "費用 0円（Gemini 無料枠：文章の生成 3 回／音声は VOICEVOX）",
+    "credits": "VOICEVOX:春日部つむぎ / VOICEVOX:玄野武宏",
+    "bgm_credit": ""
+  }
+]
