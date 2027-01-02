@@ -1,5 +1,41 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "AI実装のコスト管理と世界情勢",
+    "segments": [
+      {
+        "kind": "headline",
+        "title": "アメリカとイスラエルがイラン攻撃、報復も発生",
+        "interest": "世界情勢"
+      },
+      {
+        "kind": "headline",
+        "title": "SpaceXSIがGrok 5を発表、コスト低減もアピール",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "headline",
+        "title": "日本郵便がはがき料金を120円へ値上げ検討",
+        "interest": "中小企業・価格転嫁"
+      },
+      {
+        "kind": "headline",
+        "title": "今年の日本経済は設備投資が牽引も個人消費は慎重",
+        "interest": "日本の経済・金融"
+      },
+      {
+        "kind": "deep",
+        "title": "膨らむAIコストをどう抑えるか、投資判断の軸",
+        "interest": "AI・テック"
+      },
+      {
+        "kind": "skill",
+        "title": "先手を打って主導権を握るファーストオファーの技術",
+        "interest": "スキル"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "title": "価格転嫁と賃上げの行方とAI情報流出",
     "segments": [
